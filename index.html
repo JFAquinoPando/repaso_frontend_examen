@@ -5,12 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Prueba con API</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <script src="./js/consultarApi.js" defer></script>
 </head>
 <body class="bg-gray-900 h-screen grid place-items-center">
     <search class="w-[600px] bg-slate-500 mx-auto p-6">
-        <form method="get">
+        <form action="//google.com/search" method="get">
         <input 
-            type="text" 
+            type="text"
+            name="q" 
             class="w-96 border border-black p-4 placeholder:text-black" 
             placeholder="Ingresa el nombre o ID del Pokémon"
         >
