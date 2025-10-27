@@ -11,7 +11,7 @@ formulario.addEventListener("submit", async function (evento) {
     const pokemon = await res.json()
 
     const tipos = pokemon.types.map(tipo => {
-        return tipo.type.name
+        return `<span class='${tipo.type.name} p-3'>${tipo.type.name}</span>`
     })
 
     const tarjeta = `<article class="bg-slate-100 p-3">
@@ -20,7 +20,7 @@ formulario.addEventListener("submit", async function (evento) {
             </div>
             <h3 class="text-center">${pokemon.name}</h3>
             <div class="bg-red-200 my-8 py-4 px-2 flex justify-evenly">
-                <span>${tipos.join("</span><span>")}</span>
+                ${tipos.join("")}
             </div>
             <div class="text-center">
                 <button class="text-white bg-gray-900 w-48 p-6 rounded-xl" data-sonido="${pokemon.cries.latest}">

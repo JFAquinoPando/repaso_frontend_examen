@@ -1,0 +1,37 @@
+.fire{
+    background-color: orangered;
+    color: whitesmoke;
+}
+
+.flying{
+    background-color: rgb(0, 255, 229);
+    color: rgb(45, 45, 45);
+}
+
+.electric{
+    background-color: yellow;
+    color: black;
+}
+
+.water{
+    background-color:darkblue;
+    color: whitesmoke;
+}
+
+img{
+    animation: animacion 3s ease-in-out infinite;
+}
+
+@keyframes animacion {
+    0%  {
+        transform: translateY(-10px);
+    }
+    50% {
+        
+        transform: translateY(10px);
+    }
+    100%{
+        transform: translateY(-10px);
+    }
+}
+
